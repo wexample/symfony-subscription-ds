@@ -1,7 +1,7 @@
 {
   "name": "wexample/symfony-subscription-ds",
   "description": "Design-system screens for symfony-subscription: an account's plan and what is left of it, on its profile; another plan given from its page in the administration",
-  "version": "2.0.21",
+  "version": "2.0.22",
   "type": "library",
   "license": "MIT",
   "autoload": {
@@ -15,7 +15,7 @@
     "wexample/symfony-user-ds": ">=12.0.0",
     "wexample/symfony-design-system": ">=55.0.0",
     "wexample/symfony-helpers": ">=19.3.0",
-    "wexample/symfony-loader": ">=31.0.0",
+    "wexample/symfony-loader": ">=31.1.0",
     "wexample/symfony-forms": ">=20.0.0"
   },
   "repositories": [
