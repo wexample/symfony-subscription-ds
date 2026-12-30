@@ -1,0 +1,6 @@
+{
+    "title": "Wire into Syrtis",
+    "status": "done",
+    "content": "The package is written; Syrtis does not require it yet in its composer.json, so\nits bundle cannot be registered there. Once `wexample/symfony-subscription-ds`\nis required:\n\n- `config/bundles.php`: `Wexample\\SymfonySubscriptionDs\\WexampleSymfonySubscriptionDsBundle::class => ['all' => true]`;\n- `config/routes/symfony_user.yaml`: import `@WexampleSymfonySubscriptionDsBundle/Controller/` (attribute);\n- the page test kept beside this note (`syrtis-SubscriptionPageTest.php.txt`) as\n  `tests/Controller/Pages/SubscriptionPageTest.php`, run.",
+    "journal_id": "wire-into-syrtis"
+}

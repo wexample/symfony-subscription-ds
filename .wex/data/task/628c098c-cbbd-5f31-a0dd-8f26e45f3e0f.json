@@ -1,0 +1,6 @@
+{
+    "title": "Subscription pages: an account's plan and credit, and an administrator's hand on them",
+    "status": "done",
+    "content": "The front of symfony-subscription (ticket `subscription-core` there), first\nused by Syrtis. Built from the design system's components, none drawn anew: if\none is missing, a ticket to symfony-design-system.\n\n## For the account\n\nA block among the account's pages (those of symfony-user-ds):\n\n- the running plan and since when;\n- what is left to consume, or « unlimited »;\n- the past subscriptions, with their dates.\n\n## For an administrator\n\nOn an account's page:\n\n- the same block;\n- putting the account on a plan from now (the package's `subscribe`), a\n  confirmation before, the running one ended.\n\n## Later\n\n- The consumption over time as a chart (symfony-charts-ds), once the meter of\n  the application says per day.\n- The refusals (`no_subscription`, `credit_spent`) are already in the account's\n  history (symfony-activity-ds): link to it rather than list them again.",
+    "journal_id": "subscription-pages"
+}
